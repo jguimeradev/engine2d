@@ -1,4 +1,4 @@
-# engine2d
+# engine2d - feat
 
 A small 2D game engine in C99, built on **SDL2** for the window, input and
 OpenGL context, and **OpenGL 3.3** for drawing. It comes with **Mossbrook**,
