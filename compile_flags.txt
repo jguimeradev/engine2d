@@ -1,0 +1,6 @@
+-std=c99
+-Isrc
+-Ivendor
+-Ivendor/SDL2/include
+-Ivendor/SDL2/include/SDL2
+-D_REENTRANT
